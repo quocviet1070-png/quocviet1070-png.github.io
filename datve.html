@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đặt vé - Vé Nhanh</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">🚌 Vé Nhanh</div>
+    <nav>
+      <a href="index.html">Trang chủ</a>
+      <a href="datve.html" class="active">Đặt vé</a>
+      <a href="theodoi.html">Theo dõi chuyến</a>
+    </nav>
+  </header>
+
+  <section class="booking">
+    <h2>Đặt vé phương tiện</h2>
+    <form>
+      <label>Phương tiện:</label>
+      <select>
+        <option>Xe khách</option>
+        <option>Tàu hỏa</option>
+        <option>Máy bay</option>
+      </select>
+
+      <label>Điểm đi:</label>
+      <input type="text" placeholder="VD: Hà Nội" required>
+      <label>Điểm đến:</label>
+      <input type="text" placeholder="VD: Huế" required>
+      <label>Ngày khởi hành:</label>
+      <input type="date" required>
+      <label>Số ghế muốn đặt:</label>
+      <input type="number" min="1" max="10" value="1">
+
+      <label>Họ và tên:</label>
+      <input type="text" placeholder="Nguyễn Văn A" required>
+      <label>Email liên hệ:</label>
+      <input type="email" placeholder="email@example.com" required>
+
+      <button type="submit">Xác nhận đặt vé</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 - Vé Nhanh | Email hỗ trợ: hotro@venhanh.vn</p>
+  </footer>
+</body>
+</html>
